@@ -1,0 +1,2 @@
+Selected Model,MAE,MSE,RMSE,R2 Score,Training Records,Testing Records,Input Features
+Gradient Boosting Regression,0.46093352745869914,0.3286873864391713,0.5733126428391155,0.19901232829925564,1603,401,37
