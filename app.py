@@ -9,7 +9,7 @@ from pathlib import Path
 # 1. CONFIGURATION
 # ==========================================================
 
-PROJECT_DIR = Path(r"C:\Users\sam\Documents\DataMining\DM project")
+PROJECT_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = PROJECT_DIR / "Models" / "final_ridge_regression_pipeline.pkl"
 RESULTS_DIR = PROJECT_DIR / "Results"
